@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-ShapeTheFuture-0.1.0";
 const contentToCache = [
     "Build/SuperVisorBuild.loader.js",
-    "Build/SuperVisorBuild.framework.js.unityweb",
-    "Build/SuperVisorBuild.data.unityweb",
-    "Build/SuperVisorBuild.wasm.unityweb",
+    "Build/SuperVisorBuild.framework.js",
+    "Build/SuperVisorBuild.data",
+    "Build/SuperVisorBuild.wasm",
     "TemplateData/style.css"
 
 ];
